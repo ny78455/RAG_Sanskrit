@@ -1,0 +1,5 @@
+{
+  "name": "Sanskrit RAG Explorer",
+  "description": "A client-side Retrieval-Augmented Generation (RAG) system for Sanskrit stories using Gemini models. It ingests Sanskrit texts, creates embeddings, and answers questions in both Sanskrit and English based on the provided context.",
+  "requestFramePermissions": []
+}
